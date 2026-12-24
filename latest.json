@@ -1,10 +1,23 @@
 {
- "code": 3,
- "version": "0.1.1",
+ "code": 4,
+ "version": "0.1.2",
  "apk": "Hawwit.apk",
- "sha256": "e416c500b4e470b9c5d1f26b32b4fff477bd1f89d894adda84895176fe067bb3",
- "size": 22510944,
+ "sha256": "445a24ecb02b4a03b4c484c42b788668a135a1cbfa6cd286c7c5341b748fe510",
+ "size": 22513384,
  "releases": [
+  {
+   "code": 4,
+   "version": "0.1.2",
+   "date": "2026-12-24",
+   "ar": [
+    "نتائج البحث صارت بنفس ألوان حوّط وجوالك، في الوضع الداكن والفاتح",
+    "الفاصلة والنقطة آخر الكلمة ما عاد تنحسب مع البحث"
+   ],
+   "en": [
+    "Search results now use the same colors as Hawwit and your phone, in dark and light mode",
+    "A comma or full stop at the end of a word is no longer part of the search"
+   ]
+  },
   {
    "code": 3,
    "version": "0.1.1",
