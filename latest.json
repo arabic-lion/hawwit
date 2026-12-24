@@ -1,10 +1,27 @@
 {
- "code": 5,
- "version": "0.2.0",
+ "code": 6,
+ "version": "0.3.0",
  "apk": "Hawwit.apk",
- "sha256": "3f6ba17d6f4d06cc588a328d0da758fb8233a19543d53e5307827423ea231089",
- "size": 22851534,
+ "sha256": "3d96dbf0d47dce36fa60066a121b88d654f3f9b218a8ea2aee5aa0685e8589b6",
+ "size": 23290746,
  "releases": [
+  {
+   "code": 6,
+   "version": "0.3.0",
+   "date": "2026-12-24",
+   "ar": [
+    "شريط بحث: اكتب وتطلع لك الاقتراحات والنتائج، من الشاشة المجمّدة أو من التطبيق",
+    "ودجت بحث للشاشة الرئيسية",
+    "رموز QR اللي في الشاشة: تشوف الرابط قبل ما تفتحه، وتتصل بشبكة الواي فاي",
+    "البحث بالصوت على جوالك بدون نت للتعرف على الكلام. اختياري، ونموذجه ينزل من شاشة حوّط الرئيسية"
+   ],
+   "en": [
+    "A search bar: type to see suggestions and results, over the frozen screen or in the app",
+    "A search widget for the home screen",
+    "QR codes on the screen: see the link before opening it, and connect to Wi-Fi",
+    "Voice search that recognizes speech on your phone. Optional; download its model from Hawwit's main screen"
+   ]
+  },
   {
    "code": 5,
    "version": "0.2.0",
