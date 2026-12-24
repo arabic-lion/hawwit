@@ -1,10 +1,25 @@
 {
- "code": 6,
- "version": "0.3.0",
+ "code": 7,
+ "version": "0.4.0",
  "apk": "Hawwit.apk",
- "sha256": "3d96dbf0d47dce36fa60066a121b88d654f3f9b218a8ea2aee5aa0685e8589b6",
- "size": 23290746,
+ "sha256": "b754e7bcc2ef0452f8b60426a7a50bc0fd7d1144b5d2a96ae3b77733e1063aa4",
+ "size": 23325078,
  "releases": [
+  {
+   "code": 7,
+   "version": "0.4.0",
+   "date": "2026-12-24",
+   "ar": [
+    "البحث بالصور: حوّط على صورة ويقول لك وش فيها، ثم يبحث عن اسمها في DuckDuckGo. الصورة ما تطلع من جوالك",
+    "الروابط ورموز QR تنقرا لحالها أول ما تتجمد الشاشة، وتطلع لك أزرار تفتحها",
+    "البحث بالصوت والبحث بالصور ينزلون لحالهم بالخلفية على الواي فاي، وتقدر تلغيهم من شاشة حوّط الرئيسية"
+   ],
+   "en": [
+    "Picture search: circle a picture to see what it shows, then search DuckDuckGo for its name. The picture stays on your phone",
+    "Links and QR codes are read as soon as the screen freezes, with buttons to open them",
+    "Voice and picture search download by themselves in the background on Wi-Fi; you can cancel them on Hawwit's main screen"
+   ]
+  },
   {
    "code": 6,
    "version": "0.3.0",
