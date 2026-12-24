@@ -1,10 +1,23 @@
 {
- "code": 2,
- "version": "0.1.0",
+ "code": 3,
+ "version": "0.1.1",
  "apk": "Hawwit.apk",
- "sha256": "70d577705f4844822c5524254046d24299a73d53b45409f0c30644dcf1d1e7a5",
- "size": 22152985,
+ "sha256": "e416c500b4e470b9c5d1f26b32b4fff477bd1f89d894adda84895176fe067bb3",
+ "size": 22510944,
  "releases": [
+  {
+   "code": 3,
+   "version": "0.1.1",
+   "date": "2026-12-24",
+   "ar": [
+    "حوّط يحدّث نفسه من GitHub: ينزّل النسخة الجديدة على الواي فاي ويركّبها وأنت ما تستخدمه",
+    "تقدر تشيك على التحديث بنفسك، أو توقف التحديث التلقائي والتنبيه، من شاشة حوّط الرئيسية"
+   ],
+   "en": [
+    "Hawwit updates itself from GitHub: it downloads new versions on Wi-Fi and installs them while you are not using it",
+    "Check for updates yourself, or turn off automatic updates and alerts, from Hawwit's main screen"
+   ]
+  },
   {
    "code": 2,
    "version": "0.1.0",
