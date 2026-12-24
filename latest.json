@@ -1,10 +1,27 @@
 {
- "code": 4,
- "version": "0.1.2",
+ "code": 5,
+ "version": "0.2.0",
  "apk": "Hawwit.apk",
- "sha256": "445a24ecb02b4a03b4c484c42b788668a135a1cbfa6cd286c7c5341b748fe510",
- "size": 22513384,
+ "sha256": "3f6ba17d6f4d06cc588a328d0da758fb8233a19543d53e5307827423ea231089",
+ "size": 22851534,
  "releases": [
+  {
+   "code": 5,
+   "version": "0.2.0",
+   "date": "2026-12-24",
+   "ar": [
+    "حوّط صار بالطراز النجدي مثل باقي تطبيقاتنا: الشُرَف والأيقونات والألوان، وأيقونة جديدة",
+    "اختر الدرجة (طين، سمر، سعف، سماء)، والوضع، والأسود الصافي",
+    "نتائج البحث تلبس نفس الدرجة والوضع اللي اخترته",
+    "التطبيقات المستثناة صار لها صفحة لحالها"
+   ],
+   "en": [
+    "Hawwit now wears the Najdi style like our other apps: battlements, icons and colors, and a new app icon",
+    "Choose the tone (Clay, Acacia, Fronds, Sky), the mode, and pure black",
+    "Search results follow the tone and mode you choose",
+    "Excluded apps have their own page"
+   ]
+  },
   {
    "code": 4,
    "version": "0.1.2",
