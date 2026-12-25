@@ -13,6 +13,7 @@ Hawwit itself is all rights reserved. It includes these components under their o
 | Picture search model, downloaded separately: image half of SigLIP 2 base patch16-224 by Google (https://huggingface.co/google/siglip2-base-patch16-224), ONNX export in 4 bits by onnx-community | Apache-2.0 |
 | Names for picture search: Open Images V7 class names © Google LLC (https://storage.googleapis.com/openimages/web/index.html), turned into vectors with SigLIP 2 | CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) |
 | More names and the Arabic names for picture search: Wikidata (https://www.wikidata.org) | CC0 1.0 |
+| Screen translation models, downloaded separately: English-Arabic and Arabic-English base-memory models © Mozilla and contributors (https://github.com/mozilla/translations), converted from the Marian format to ONNX with the same weights. The converted files and the conversion script are at https://github.com/arabic-lion/hawwit/releases/tag/translate-1 | MPL-2.0 (https://mozilla.org/MPL/2.0/) |
 | ZXing core 3.5.3 (https://github.com/zxing/zxing) | Apache-2.0 |
 | Kotlin and kotlinx.coroutines (https://github.com/JetBrains/kotlin) | Apache-2.0 |
 

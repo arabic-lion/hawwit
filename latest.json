@@ -1,10 +1,29 @@
 {
- "code": 7,
- "version": "0.4.0",
+ "code": 8,
+ "version": "0.5.0",
  "apk": "Hawwit.apk",
- "sha256": "b754e7bcc2ef0452f8b60426a7a50bc0fd7d1144b5d2a96ae3b77733e1063aa4",
- "size": 23325078,
+ "sha256": "0611ade854cebbad15c6328cf65b9b57463d4c91d5d383ae4566ef07a22e5cb2",
+ "size": 23395074,
  "releases": [
+  {
+   "code": 8,
+   "version": "0.5.0",
+   "date": "2026-12-25",
+   "ar": [
+    "ترجمة الشاشة بين العربي والإنجليزي مكان النص نفسه، على جوالك وبدون نت. واضغط على أي سطر تشوف أصله",
+    "الصورة اللي تحوّطها تنرسل لحالها لـ Duck.ai من DuckDuckGo، ويجاوبك وش هي وتقدر تكمل معه الأسئلة. أول مرة تضغط Ask بنفسك عشان توافق على شروطه، وتقدر تطفيه من شاشة حوّط الرئيسية وتبقى الصور في جوالك",
+    "نتيجة الصورة تنفتح على طول: الجواب، وصور مشابهة، ومواقع. والأسماء الثانية أزرار فوقها",
+    "اسحب زوايا الإطار عشان تضبط الجزء اللي تبي",
+    "الاسم الكبير المكتوب على المنتج ينضاف للبحث"
+   ],
+   "en": [
+    "Screen translation between Arabic and English, right where the text is, on your phone and without internet. Tap a line to see the original",
+    "Pictures you circle are sent to DuckDuckGo's Duck.ai by themselves, which says what they are and takes more questions. The first time, you press Ask yourself to accept its terms; turn it off on Hawwit's main screen to keep pictures on your phone",
+    "Picture results open right away: an answer, similar images and sites, with the other possible names as buttons",
+    "Drag the corners of the frame to adjust what you circled",
+    "A name printed large on a product is added to the search"
+   ]
+  },
   {
    "code": 7,
    "version": "0.4.0",
