@@ -1,31 +1,33 @@
-# حوّط 0.5.0
+# حوّط 0.6.0
 
 تطبيق أندرويد: اضغط مطوّل على شريط التنقل، وحوّط على أي نص أو صورة في الشاشة، وابحث عنه في DuckDuckGo، أو ترجم الشاشة مكانها. قراءة الشاشة والترجمة على جوالك. اللي يطلع منه: الكلام اللي تبحث عنه، والصورة اللي تحوّطها تروح لـ Duck.ai وتقدر تطفي هذا. التطبيق يحدّث نفسه من هنا. النسخة هذي للتجربة.
 
 **التنزيل:** [Hawwit.apk](https://github.com/arabic-lion/hawwit/raw/main/Hawwit.apk) (أندرويد 14 وأحدث، معالج 64-بت).
 
-بصمة SHA-256: `0611ade854cebbad15c6328cf65b9b57463d4c91d5d383ae4566ef07a22e5cb2`
+بصمة SHA-256: `4eebcbf73c94e079250c1322220c584902077d47195655f05e80bc263f248c63`
 
-## الجديد في 0.5.0
-- ترجمة الشاشة بين العربي والإنجليزي مكان النص نفسه، على جوالك وبدون نت. واضغط على أي سطر تشوف أصله
-- الصورة اللي تحوّطها تنرسل لحالها لـ Duck.ai من DuckDuckGo، ويجاوبك وش هي وتقدر تكمل معه الأسئلة. أول مرة تضغط Ask بنفسك عشان توافق على شروطه، وتقدر تطفيه من شاشة حوّط الرئيسية وتبقى الصور في جوالك
-- نتيجة الصورة تنفتح على طول: الجواب، وصور مشابهة، ومواقع. والأسماء الثانية أزرار فوقها
-- اسحب زوايا الإطار عشان تضبط الجزء اللي تبي
-- الاسم الكبير المكتوب على المنتج ينضاف للبحث
+## الجديد في 0.6.0
+- الترجمة وأنت تتنقل: ترجم الشاشة ثم اضغط "كمّل وأنت تتنقل"، وتمشي الترجمة معك في أي تطبيق. تختفي وقت التمرير وترجع لما توقف، وزر إيقافها قدامك
+- ترجمة أدق للصفحات اللي فيها عربي جنب إنجليزي: حوّط ياخذ الكلام من التطبيق نفسه إذا توفر، ويترجم الأجنبي بس ويخلي الباقي مثل ما هو
+- شكل جديد: شريط بحث عريض آخره المايك، وجنبه زر الترجمة
+- الإشعارات والمكالمات تطلع فوق حوّط
+- حركات أنعم في الفتح والتحويط والنتائج والإغلاق
+- ما عاد يطلع لك كلام عن التحميل وأنت تستخدمه: الزر يظهر إذا صار جاهز، والتفاصيل في صفحة "ملفات حوّط"
 
 جميع الحقوق محفوظة. رخص المكونات المستخدمة في [THIRD_PARTY.md](THIRD_PARTY.md).
 
 ---
 
-# Hawwit 0.5.0
+# Hawwit 0.6.0
 
 Android app: hold the navigation handle, circle any text or picture on screen, and search for it on DuckDuckGo. It also translates the screen in place. Reading and translation happen on your phone. What leaves it: the words you search for, and pictures you circle, which go to Duck.ai unless you turn that off. The app updates itself from this page. This is a test version.
 Download: [Hawwit.apk](https://github.com/arabic-lion/hawwit/raw/main/Hawwit.apk) (Android 14+, 64-bit ARM).
 
-- Screen translation between Arabic and English, right where the text is, on your phone and without internet. Tap a line to see the original
-- Pictures you circle are sent to DuckDuckGo's Duck.ai by themselves, which says what they are and takes more questions. The first time, you press Ask yourself to accept its terms; turn it off on Hawwit's main screen to keep pictures on your phone
-- Picture results open right away: an answer, similar images and sites, with the other possible names as buttons
-- Drag the corners of the frame to adjust what you circled
-- A name printed large on a product is added to the search
+- Translation that follows you: translate the screen, press “Keep translating”, and it goes on in any app. It hides while you scroll, comes back when you stop, and its stop button stays in sight
+- More accurate where Arabic stands next to English: Hawwit takes the words from the app itself when it can, translates only the foreign ones and leaves the rest alone
+- A new look: a wide search bar that ends with the microphone, with the translate button beside it
+- Notifications and calls show over Hawwit
+- Smoother motion when opening, circling, showing results and closing
+- No more talk of downloads while you use it: a button appears once it is ready, and the details are under “Hawwit files”
 
 All rights reserved. Component licences are in [THIRD_PARTY.md](THIRD_PARTY.md).
