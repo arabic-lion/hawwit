@@ -1,10 +1,25 @@
 {
- "code": 10,
- "version": "1.0.0",
+ "code": 11,
+ "version": "1.0.1",
  "apk": "Hawwit.apk",
- "sha256": "9c12595819f0a3e42fae62ed69e52a9c3b1e2327531f42993267e9a1b425d30e",
- "size": 23504521,
+ "sha256": "40dfc05d326b0b7ef9fc5c9b67b30eb7d94090a6b3f5cca1f053c40b6edfcfe3",
+ "size": 23511581,
  "releases": [
+  {
+   "code": 11,
+   "version": "1.0.1",
+   "date": "2026-12-28",
+   "ar": [
+    "الترجمة وأنت تتنقل صارت ثابتة: عدّاد أو ساعة في الشاشة ما عاد يخفيها كل شوي",
+    "دخول أبسط: الشريط يطلع من تحت على طول أول ما تضغط، بحركة وحدة",
+    "الخروج عكس الدخول: الشريط ينزل والشاشة تبقى مكانها"
+   ],
+   "en": [
+    "Translation while you move around now stays put: a countdown or a clock on the screen no longer makes it vanish",
+    "A simpler way in: the bar comes up from the bottom at once, in a single move",
+    "The way out is the same in reverse: the bar goes down and the screen stays where it is"
+   ]
+  },
   {
    "code": 10,
    "version": "1.0.0",
