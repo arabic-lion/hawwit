@@ -1,10 +1,29 @@
 {
- "code": 12,
- "version": "1.1.0",
+ "code": 13,
+ "version": "1.2.0",
  "apk": "Hawwit.apk",
- "sha256": "0fb247d81f4aa30282b29888647bbe309315a2fc357aac09adc72694eecfe7a2",
- "size": 23567309,
+ "sha256": "36db5357ccfee8ed842499a5cb49e697e200b406304e28d9065c44deda18fc55",
+ "size": 24378035,
  "releases": [
+  {
+   "code": 13,
+   "version": "1.2.0",
+   "date": "2026-12-29",
+   "ar": [
+    "جواب Duck.ai صار يطلع بشكل حوّط: اسم الشي، وشرحه، وأسئلة جاهزة، وخانة تكتب فيها سؤالك. وصفحتهم تشتغل ورا بدون ما تشوفها",
+    "تقدر تنسخ الجواب أو تشاركه أو ترسله لدفتر",
+    "كبّر الشاشة بإصبعين، وحوّط على الأشياء الصغيرة وأنت مكبّر",
+    "السحب من طرف الشاشة يرجّعك على طول وما عاد يرسم. ومن الجواب: رجعة للشاشة، والثانية تطلعك",
+    "قارئ QR جديد يلقط الرموز الصغيرة والمايلة واللي فيها شوية تشويش"
+   ],
+   "en": [
+    "Duck.ai's answers now appear in Hawwit's own look: the name, what it is, ready questions and room to type yours. Their page works unseen behind it",
+    "Copy an answer, share it or send it to Daftar",
+    "Pinch to zoom the screen, and circle small things while zoomed in",
+    "Swiping from the side goes back at once and no longer draws. From an answer, one step goes to the screen and the next one leaves",
+    "A new QR reader that picks up small, tilted and slightly blurred codes"
+   ]
+  },
   {
    "code": 12,
    "version": "1.1.0",
@@ -172,19 +191,6 @@
    "en": [
     "Search results now use the same colors as Hawwit and your phone, in dark and light mode",
     "A comma or full stop at the end of a word is no longer part of the search"
-   ]
-  },
-  {
-   "code": 3,
-   "version": "0.1.1",
-   "date": "2026-12-24",
-   "ar": [
-    "حوّط يحدّث نفسه من GitHub: ينزّل النسخة الجديدة على الواي فاي ويركّبها وأنت ما تستخدمه",
-    "تقدر تشيك على التحديث بنفسك، أو توقف التحديث التلقائي والتنبيه، من شاشة حوّط الرئيسية"
-   ],
-   "en": [
-    "Hawwit updates itself from GitHub: it downloads new versions on Wi-Fi and installs them while you are not using it",
-    "Check for updates yourself, or turn off automatic updates and alerts, from Hawwit's main screen"
    ]
   }
  ]
