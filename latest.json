@@ -1,10 +1,23 @@
 {
- "code": 13,
- "version": "1.2.0",
+ "code": 14,
+ "version": "1.2.1",
  "apk": "Hawwit.apk",
- "sha256": "36db5357ccfee8ed842499a5cb49e697e200b406304e28d9065c44deda18fc55",
- "size": 24378035,
+ "sha256": "bf7a95f3d5ca25d52d91ab132288e9ee67d3681efc0ea67447a8c1929f12f96a",
+ "size": 24373851,
  "releases": [
+  {
+   "code": 14,
+   "version": "1.2.1",
+   "date": "2026-12-29",
+   "ar": [
+    "انشالت قائمة التخمينات اللي تطلع بعد ما تقفل الجواب، وترجع للشاشة نظيفة على طول",
+    "تبويب الصور والمواقع يبحث عن الاسم اللي عرفه Duck.ai، وتقدر تعدله بضغطة"
+   ],
+   "en": [
+    "The list of guesses after closing an answer is gone; you go straight back to a clean screen",
+    "Images and Sites search for the name Duck.ai found, and a tap lets you change it"
+   ]
+  },
   {
    "code": 13,
    "version": "1.2.0",
@@ -178,19 +191,6 @@
     "Choose the tone (Clay, Acacia, Fronds, Sky), the mode, and pure black",
     "Search results follow the tone and mode you choose",
     "Excluded apps have their own page"
-   ]
-  },
-  {
-   "code": 4,
-   "version": "0.1.2",
-   "date": "2026-12-24",
-   "ar": [
-    "نتائج البحث صارت بنفس ألوان حوّط وجوالك، في الوضع الداكن والفاتح",
-    "الفاصلة والنقطة آخر الكلمة ما عاد تنحسب مع البحث"
-   ],
-   "en": [
-    "Search results now use the same colors as Hawwit and your phone, in dark and light mode",
-    "A comma or full stop at the end of a word is no longer part of the search"
    ]
   }
  ]
