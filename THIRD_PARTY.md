@@ -6,7 +6,7 @@ Hawwit itself is all rights reserved. It includes these components under their o
 |---|---|
 | PaddleOCR models: PP-OCRv6_tiny_det, arabic_PP-OCRv5_mobile_rec (https://github.com/PaddlePaddle/PaddleOCR), converted to ONNX by PaddlePaddle, character list extracted to text | Apache-2.0 |
 | ONNX Runtime 1.28.0 (https://github.com/microsoft/onnxruntime); its own bundled components: https://github.com/microsoft/onnxruntime/blob/v1.28.0/ThirdPartyNotices.txt | MIT |
-| AndroidX, Jetpack Compose and Material 3 (https://android.googlesource.com/platform/frameworks/support) | Apache-2.0 |
+| AndroidX with CameraX, Jetpack Compose and Material 3 (https://android.googlesource.com/platform/frameworks/support) | Apache-2.0 |
 | Aref Ruqaa font (https://github.com/alif-type/aref-ruqaa) | SIL OFL 1.1 |
 | Voice search model, downloaded separately: weights by abdullahtb, FastConformer-Arabic-SADA-Finetune-SAREI (https://huggingface.co/abdullahtb/FastConformer-Arabic-SADA-Finetune-SAREI), fine-tuned on the SADA dataset. Changed: placed in the CTC graph below and compressed to 4 and 8 bits | Apache-2.0 |
 | Base of the voice model: stt_ar_fastconformer_hybrid_large_pcd_v1.0 © NVIDIA Corporation (https://huggingface.co/nvidia/stt_ar_fastconformer_hybrid_large_pcd_v1.0), ONNX export by OpenVoiceOS; its word list is included in the app | CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) |
@@ -21,6 +21,7 @@ Hawwit itself is all rights reserved. It includes these components under their o
 | Traditional to simplified Chinese characters: OpenCC (https://github.com/BYVoid/OpenCC), single characters only | Apache-2.0 |
 | ZXing core 3.5.3 (https://github.com/zxing/zxing) | Apache-2.0 |
 | zxing-cpp 3.1.1 (https://github.com/zxing-cpp/zxing-cpp) | Apache-2.0 |
+| Guava (https://github.com/google/guava) and Dagger (https://github.com/google/dagger), used by CameraX | Apache-2.0 |
 | Kotlin and kotlinx.coroutines (https://github.com/JetBrains/kotlin) | Apache-2.0 |
 
 ## MIT License (ONNX Runtime)

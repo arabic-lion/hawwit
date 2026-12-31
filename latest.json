@@ -1,10 +1,33 @@
 {
- "code": 16,
- "version": "1.4.0",
+ "code": 17,
+ "version": "1.5.0",
  "apk": "Hawwit.apk",
- "sha256": "350df749528b461125c11ed4d4600ef7ee6a6a0512a8c8ed31d0fa956f2901e1",
- "size": 24892616,
+ "sha256": "a83bd72f0f54ef8a0731880c658369f491186b4c5532d4d02397cccc915e25a0",
+ "size": 26123006,
  "releases": [
+  {
+   "code": 17,
+   "version": "1.5.0",
+   "date": "2026-12-31",
+   "ar": [
+    "كاميرا داخل حوّط: صوّر أي شي قدامك، وتتجمد الصورة ومعها التحويط والبحث والترجمة",
+    "زر «ترجمة» في الكاميرا يصوّر ويترجم بضغطة وحدة",
+    "الصورة المايلة أو المصوّرة من الجنب تتعدل لحالها، فينقرا نصها أدق",
+    "وجّه الكاميرا على QR ويطلع لك محتواه فوق زر التصوير، وما يفتح إلا إذا ضغطته",
+    "تفتح الكاميرا من شريط حوّط، ومن الودجت، ومن الإعدادات السريعة إذا أضفتها",
+    "صور الكاميرا ما تنحفظ إلا إذا طلبت، وما ينرسل منها إلا اللي تحوّطه",
+    "في «ملفات حوّط» تشوف كم ثانية تاخذ القراءة والترجمة على جوالك"
+   ],
+   "en": [
+    "A camera inside Hawwit: take a photo of anything in front of you, and it freezes with circling, search and translation",
+    "The Translate button in the camera takes the photo and translates it in one tap",
+    "Photos that are tilted or taken from the side are straightened by themselves, so their text is read more accurately",
+    "Point the camera at a QR code and what it holds shows above the shutter; it opens only when you tap it",
+    "Open the camera from the Hawwit bar, the widget, or Quick Settings once you add it there",
+    "Camera photos are saved only if you ask, and only what you circle is sent",
+    "Hawwit's files now shows how many seconds reading and translating take on your phone"
+   ]
+  },
   {
    "code": 16,
    "version": "1.4.0",
@@ -184,21 +207,6 @@
     "Picture results open right away: an answer, similar images and sites, with the other possible names as buttons",
     "Drag the corners of the frame to adjust what you circled",
     "A name printed large on a product is added to the search"
-   ]
-  },
-  {
-   "code": 7,
-   "version": "0.4.0",
-   "date": "2026-12-24",
-   "ar": [
-    "البحث بالصور: حوّط على صورة ويقول لك وش فيها، ثم يبحث عن اسمها في DuckDuckGo. الصورة ما تطلع من جوالك",
-    "الروابط ورموز QR تنقرا لحالها أول ما تتجمد الشاشة، وتطلع لك أزرار تفتحها",
-    "البحث بالصوت والبحث بالصور ينزلون لحالهم بالخلفية على الواي فاي، وتقدر تلغيهم من شاشة حوّط الرئيسية"
-   ],
-   "en": [
-    "Picture search: circle a picture to see what it shows, then search DuckDuckGo for its name. The picture stays on your phone",
-    "Links and QR codes are read as soon as the screen freezes, with buttons to open them",
-    "Voice and picture search download by themselves in the background on Wi-Fi; you can cancel them on Hawwit's main screen"
    ]
   }
  ]
